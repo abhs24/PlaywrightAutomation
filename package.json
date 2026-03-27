@@ -1,0 +1,28 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.6.0",
+    "@playwright/test": "^1.58.1",
+    "chai": "^4.3.7",
+    "cucumber-html-reporter": "^7.2.0"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "xml2js": "^0.6.2"
+  },
+  "scripts": {
+    "test": "cucumber-js --require BDD_MOSS/Steps/**/*.js --require BDD_MOSS/Features/**/*.feature ",
+    "test:cucumber": "npx cucumber-js --config cucumber-test.config.js",
+    "test:cucumber:report": "npm run test:cucumber && node generate-html-report.js",
+    "test:moss": "npx cucumber-js --config cucumber-test.config.js && node generate-html-report.js",
+    "test:bdd": "node run-cucumber-with-report.js",
+    "test:soap-workflow": "node run-cucumber-with-report.js"
+  }
+}

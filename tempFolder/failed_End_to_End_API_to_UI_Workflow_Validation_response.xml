@@ -1,0 +1,14 @@
+{
+  "scenarioName": "End-to-End API to UI Workflow Validation",
+  "status": "FAILED",
+  "errorMessage": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\PLAYWRIGHT-AUTOMATION\\node_modules\\@cucumber\\cucumber\\lib\\time.js:54:20)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)",
+  "globalVariables": {
+    "CONTROL_NUMBER": null,
+    "STATUS": null,
+    "REFERENCE_NUMBER": "Test_20260119T075201_62",
+    "RESPONSE_CODE": null,
+    "API_RESPONSE": null,
+    "TEST_TIMESTAMP": "2026-01-19T07:52:01.750Z"
+  },
+  "timestamp": "2026-01-19T07:52:06.966Z"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "playwright_agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "apple_stock_value.spec.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "cucumber-html-reporter": "^7.2.0"
+  }
+}

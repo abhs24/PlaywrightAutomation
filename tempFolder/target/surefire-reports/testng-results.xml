@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-17T13:42:14 IST" name="Surefire suite" finished-at="2025-12-17T13:42:33 IST" duration-ms="18776">
+    <groups>
+    </groups>
+    <test started-at="2025-12-17T13:42:14 IST" name="Surefire test" finished-at="2025-12-17T13:42:33 IST" duration-ms="18776">
+      <class name="test.java.com.automation.AutomationScript_20251217_130434">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.java.com.automation.AutomationScript_20251217_130434@1fe20588]" started-at="2025-12-17T13:42:14 IST" name="setUp" finished-at="2025-12-17T13:42:16 IST" duration-ms="1649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSOAPAPIPostWithUIValidation()[pri:0, instance:test.java.com.automation.AutomationScript_20251217_130434@1fe20588]" started-at="2025-12-17T13:42:16 IST" name="testSOAPAPIPostWithUIValidation" finished-at="2025-12-17T13:42:33 IST" duration-ms="16884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSOAPAPIPostWithUIValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.java.com.automation.AutomationScript_20251217_130434@1fe20588]" started-at="2025-12-17T13:42:33 IST" name="tearDown" finished-at="2025-12-17T13:42:33 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.java.com.automation.AutomationScript_20251217_130434 -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

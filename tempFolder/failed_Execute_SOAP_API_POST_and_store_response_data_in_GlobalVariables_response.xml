@@ -1,0 +1,14 @@
+{
+  "scenarioName": "Execute SOAP API POST and store response data in GlobalVariables",
+  "status": "FAILED",
+  "errorMessage": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\PLAYWRIGHT-AUTOMATION\\node_modules\\@cucumber\\cucumber\\lib\\time.js:54:20)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)",
+  "globalVariables": {
+    "CONTROL_NUMBER": null,
+    "STATUS": null,
+    "REFERENCE_NUMBER": "Test_20260203T093154_8",
+    "RESPONSE_CODE": null,
+    "API_RESPONSE": null,
+    "TEST_TIMESTAMP": "2026-02-03T09:31:54.860Z"
+  },
+  "timestamp": "2026-02-03T09:32:00.060Z"
+}

@@ -1,0 +1,14 @@
+{
+  "scenarioName": "Verify GlobalVariables contain SOAP API response data",
+  "status": "FAILED",
+  "errorMessage": "AssertionError: expected null not to be null\n    at World.<anonymous> (C:\\PLAYWRIGHT-AUTOMATION\\BDD_MOSS\\stepDefinations\\SOAP_API_to_MOSS_AP_Workflow.steps.cjs:151:34)",
+  "globalVariables": {
+    "CONTROL_NUMBER": null,
+    "STATUS": null,
+    "REFERENCE_NUMBER": null,
+    "RESPONSE_CODE": null,
+    "API_RESPONSE": null,
+    "TEST_TIMESTAMP": "2026-01-19T08:17:10.637Z"
+  },
+  "timestamp": "2026-01-19T08:17:11.792Z"
+}

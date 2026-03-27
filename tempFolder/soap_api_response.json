@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "statusText": "OK",
+  "data": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><s:Body><NewContractResponse xmlns=\"http://ubapi.globalpay.com\"><Result><Ok>true</Ok><HasWarnings>false</HasWarnings><Valid>true</Valid><ReferenceNumber>Test_20260113T053045_223</ReferenceNumber><ControlNumber>AS0326000034</ControlNumber><LocationResults><NewLocationResult><Ok>true</Ok><HasWarnings>false</HasWarnings><ReferenceNumber>Test_20260113T053045_223</ReferenceNumber><LocationStatus><MerchantId/><ControlNumber>AS0326000034</ControlNumber><Status>PreBoarding</Status><StatusTimestamp>0001-01-01T00:00:00</StatusTimestamp><Notes/></LocationStatus></NewLocationResult></LocationResults></Result></NewContractResponse></s:Body></s:Envelope>",
+  "headers": {
+    "x-backside-transport": "OK OK",
+    "connection": "Keep-Alive",
+    "cache-control": "private",
+    "content-type": "text/xml; charset=utf-8",
+    "date": "Tue, 13 Jan 2026 05:30:42 GMT",
+    "x-global-transaction-id": "577652096965d8801855a170",
+    "x-ratelimit-limit": "name=default,100;",
+    "x-ratelimit-remaining": "name=default,98;",
+    "transfer-encoding": "chunked"
+  }
+}

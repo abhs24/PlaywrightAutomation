@@ -1,0 +1,145 @@
+Manual Test Case: SOAP API POST Operation with UI Validation
+
+## Test Data Configuration
+
+### API Endpoint Details
+- **Base URL**: https://gpapi.qa.globalpay.com/apis-qa/ContractService
+- **Method**: POST
+- **Protocol**: SOAP 1.1/1.2
+- **Content-Type**: text/xml; charset=utf-8
+
+### Required Headers
+| Header Name | Header Value | Description |
+|-------------|--------------|-------------|
+| Content-Type | text/xml; charset=utf-8 | SOAP content type |
+| SOAPAction | "http://tempuri.org/IContractService/CreateContract" | SOAP action header |
+| X-IBM-Client-Secret | lQ7dW5wQ3rF1qQ5pQ1iS2eO0hF2dR4mL5qJ7iJ1bF2fJ6lP3vU | IBM API Gateway client secret |
+| X-IBM-Client-Id | e1970e05-9ed0-4c80-bbee-59099acb7c09 | IBM API Gateway client ID |
+| Authorization | Basic [base64_encoded_credentials] | Basic authentication header |
+| Accept | text/xml, application/soap+xml | Accept response types |
+
+### Test Environment Configuration
+- **Test Environment**: QA
+- **XML Payload Location**: C:\PLAYWRIGHT-AUTOMATION\payloads\NewContractRequest.xml
+- **Expected Response Code**: 200 (Success)
+- **Expected Response Format**: SOAP XML
+
+---
+
+**PART A: SOAP API POST Operation**
+
+Step 1: Setup Test Environment and Validate Prerequisites
+- Verify network connectivity to QA environment
+- Confirm access to XML payload directory: C:\PLAYWRIGHT-AUTOMATION\payloads
+- Validate authentication credentials are available
+- Check API endpoint accessibility: https://gpapi.qa.globalpay.com/apis-qa/ContractService
+
+Step 2: Prepare SOAP POST Request Headers
+- Set HTTP Method: **POST**
+- Configure Endpoint: **https://gpapi.qa.globalpay.com/apis-qa/ContractService**
+- Add Required Headers:
+  * Content-Type: **text/xml; charset=utf-8**
+  * SOAPAction: **"http://tempuri.org/IContractService/CreateContract"**
+  * X-IBM-Client-Secret: **lQ7dW5wQ3rF1qQ5pQ1iS2eO0hF2dR4mL5qJ7iJ1bF2fJ6lP3vU**
+  * X-IBM-Client-Id: **e1970e05-9ed0-4c80-bbee-59099acb7c09**
+  * Authorization: **Basic [encoded_credentials]**
+  * Accept: **text/xml, application/soap+xml**
+
+Step 3: Prepare and Validate XML Input Payload
+- Navigate to XML payload directory: **C:\PLAYWRIGHT-AUTOMATION\payloads**
+- Load XML file: **NewContractRequest.xml**
+- Validate XML structure and well-formed syntax
+- Generate unique ReferenceNumber: **Test_[YYYYMMDD]_[HHMMSS]** (e.g., Test_20260107_143022)
+- Update XML payload with generated ReferenceNumber value
+- Verify all required XML elements are present and valid
+
+Step 4: Extract and Store Test Data from XML
+Before sending the request, record the following values from XML payload for validation:
+  * **DBAName**: [Extract and store DBAName value]
+  * **Currency**: [Extract and store Currency value]  
+  * **ReferenceNumber**: [Store the modified ReferenceNumber value]
+  * **MerchantName**: [Extract and store MerchantName if present]
+  * **ProcessingAmount**: [Extract and store amount if present]
+
+Step 5: Execute SOAP POST Request
+- **Action**: Send POST request to endpoint
+- **URL**: https://gpapi.qa.globalpay.com/apis-qa/ContractService
+- **Request Body**: Modified XML payload with updated ReferenceNumber
+- **Timeout**: Set request timeout to 30 seconds
+- **Expected Response**: HTTP 200 with SOAP XML response
+
+Step 6: Validate Response and Extract Data
+- **Verify Response Status**: Confirm HTTP status code = **200**
+- **Validate Response Format**: Ensure response is valid XML/SOAP format
+- **Check Response Status**: Verify operation status = **"PreBoarding"** or **"Success"**
+- **Extract Critical Data**:
+  * **ControlNumber**: [Store generated ControlNumber from response]
+  * **ResponseCode**: [Store response code]
+  * **ResponseMessage**: [Store response message]
+  * **TransactionId**: [Store transaction ID if present]
+
+Step 7: Post-Request Validation
+- Validate that ControlNumber is not null/empty
+- Confirm ControlNumber follows expected format pattern
+- Store ControlNumber for UI validation: **[Order_ID_Variable]**
+- Log all response details for traceability
+- **Note**: This ControlNumber will be used for UI validation in Part B
+
+
+---
+
+<!-- **PART B: UI Validation in MOSS AP Application**
+
+Step 1: Navigate to MOSS AP Application
+- Read MOSS-AP URL from configuration: **C:\PLAYWRIGHT-AUTOMATION\BDD_MOSS\utils\appUrls.properties**
+- Open browser (Chrome/Edge recommended) in maximized window
+- Navigate to the extracted MOSS-AP application URL
+- Wait for complete page load (verify page title and main elements)
+- Verify successful login/authentication to the application
+
+Step 2: Navigate to Waiting for Docs Workbench
+- Locate the workbenches section on the main dashboard
+- Scroll down to bottom of the workbenches list
+- Find "Waiting for Docs" workbench option
+- Click to expand "Waiting for Docs" if not already expanded
+- Verify workbench expansion displays available sub-options
+- Confirm "To Be Worked On" link is visible and clickable
+
+Step 3: Access To Be Worked On Section and Validate Order
+- Click on "To Be Worked On" link under "Waiting for Docs" workbench
+- Wait for the orders list page to load completely (allow up to 10 seconds)
+- Search for the ControlNumber generated in **Part A, Step 6**
+- **Search Methods**:
+  * Use search/filter functionality if available
+  * Manually scan the orders list
+  * Use browser search (Ctrl+F) with the ControlNumber
+- **Validation Points**:
+  * Verify ControlNumber appears in the orders list
+  * Confirm order status matches expected state
+  * Validate associated data (DBAName, Currency) matches XML payload values
+- Click on the located ControlNumber to view order details
+- **Expected Result**: Successfully locate and access the order created via SOAP API
+
+---
+
+## Test Completion Checklist
+
+### SOAP API Validation ✓
+- [ ] All required headers included and formatted correctly
+- [ ] XML payload loaded and ReferenceNumber updated successfully  
+- [ ] POST request executed with 200 response
+- [ ] ControlNumber extracted and stored
+- [ ] Response data validated against expected format
+
+### UI Validation ✓  
+- [ ] MOSS AP application accessed successfully
+- [ ] "Waiting for Docs" workbench located and expanded
+- [ ] "To Be Worked On" section accessed
+- [ ] ControlNumber from API response found in UI
+- [ ] Order details match API payload data
+
+### Data Integrity ✓
+- [ ] XML payload values match UI display
+- [ ] ControlNumber consistency between API and UI
+- [ ] All test data properly documented and traced -->
+

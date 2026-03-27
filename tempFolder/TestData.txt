@@ -1,0 +1,3 @@
+DBAName: HK_Model_D_Order_ECIPP
+Currency: HKD
+ReferenceNumber: Test_20260108092453
